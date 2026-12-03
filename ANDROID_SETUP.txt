@@ -1,0 +1,8 @@
+Android permissions are inserted automatically by .github/workflows/android-apk.yml when the APK build runs.
+
+For a local build, add these inside the <manifest> element of android/app/src/main/AndroidManifest.xml:
+- android.permission.INTERNET
+- android.permission.ACCESS_COARSE_LOCATION
+- android.permission.ACCESS_FINE_LOCATION
+
+Set the app label to Al Quran ul Kareem in the Android application manifest.
